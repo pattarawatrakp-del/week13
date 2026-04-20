@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flower Store</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f9; text-align: center; }
+        h1 { color: #4b0082; } /* สีม่วง */
+        table { margin: 0 auto; border-collapse: collapse; width: 60%; background: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #ff8c00; color: white; } /* สีส้มแสด */
+    </style>
+</head>
+<body>
+    <h1>Welcome to My Flower Store 🌸</h1>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Stock</th>
+        </tr>
+        {% for flower in flowers %}
+        <tr>
+            <td>{{ flower.id }}</td>
+            <td>{{ flower.name }}</td>
+            <td>{{ flower.price }}</td>
+            <td>{{ flower.stock }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
